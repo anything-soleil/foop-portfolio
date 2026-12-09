@@ -85,9 +85,9 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Did Pre-CS help me choose my college course?
 Am I more sure or less sure about taking CS or IT? Did I start thinking about another course? Why?
 
->I realized that CS or IT is really not for me. Programming may be fun and I do like creating code or an entire file from scratch and from my own hands (it is really satisfying to be proud of something you made without any use of AI tools, and being able to understand it comprehensively as well); I just don't have the drive for it, or enough interest to pursue it as a course or job. I think it's because it's all digital, like I can only access or view my results through a screen.
+I realized that CS or IT is really not for me. Programming may be fun and I do like creating code or an entire file from scratch and from my own hands (it is really satisfying to be proud of something you made without any use of AI tools, and being able to understand it comprehensively as well); I just don't have the drive for it, or enough interest to pursue it as a course or job. I think it's because it's all digital, like I can only access or view my results through a screen.
 
->I like being able to physically build something, too, not just coding. To be able to physically touch, hold, and create a product that can be used in real life. I miss soldering, I miss robots, I miss testers, I miss line-tracing even if studying PID makes me want to explode. So I like software AND hardware, which is why CS isn't for me.
+I like being able to physically build something, too, not just coding. To be able to physically touch, hold, and create a product that can be used in real life. I miss soldering, I miss robots, I miss testers, I miss line-tracing even if studying PID makes me want to explode. So I like software AND hardware, which is why CS isn't for me.
 
 ### My advice to an incoming Grade 11 Pre-CS learner
 My advice to an incoming Grade 11 Pre-CS learner is to study and practice what you think you're gonna struggle with over the summer and during breaks. SQL? Of course. Python? Sure, another language in your skillset. AWS? Why not. Github? I beg that you do.
