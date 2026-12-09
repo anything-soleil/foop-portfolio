@@ -27,11 +27,11 @@ Hi! I'm Jan. I am an 18-year-old who loves solving problems and creating stuff i
 
 | Folder | Hurtado tile | What's inside |
 |---|---|---|
-| [01-Java-Basics](01-Java-Basics) | Topic 1 | Variables, operators, print format, user input, WW1 and ST1 programs |
-| [02-Control-Structures](02-Control-Structures) | Topic 2 | If-else, switch, loops, nested loops, WW2 and PT1 |
-| [03-Methods-and-Arrays](03-Methods-and-Arrays) | Topic 3 | Methods and one-dimensional arrays |
-| [04-Classes-and-Objects](04-Classes-and-Objects) | Topic 4 | Classes, objects, constructors, encapsulation |
-| [05-Inheritance](05-Inheritance) | Topic 5 | Extends, super, overriding |
+| [01-Java-Basics](FOOP%20Demo/01-Java-Basics) | Topic 1 | Variables, operators, print format, user input, WW1 and ST1 programs |
+| [02-Control-Structures](FOOP%20Demo/02-Control-Structures) | Topic 2 | If-else, switch, loops, nested loops, WW2 and PT1 |
+| [03-Methods-and-Arrays](FOOP%20Demo/03-Methods-and-Arrays) | Topic 3 | Methods and one-dimensional arrays |
+| [04-Classes-and-Objects](FOOP%20Demo/04-Classes-and-Objects) | Topic 4 | Classes, objects, constructors, encapsulation |
+| [05-Inheritance](FOOP%20Demo/05-Inheritance) | Topic 5 | Extends, super, overriding |
 
 ---
 
