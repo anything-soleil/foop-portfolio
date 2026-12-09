@@ -56,17 +56,17 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 1: Java Basics
 - **What I learned:** I learned how to print in Java using println and printf, the variables and data types to be used for each kind of data, operators like adding, subtracting, multiplying, and dividing. I also learned how get user input using Scanner.
 - **What was hard, and what helped:** Org Shirt Order (Med) was the hardest for me because of the amount of printing that was needed at the end and the operations I did before that, specificallly fo percentPaid because I didn't fully understand type casting during writing it. The handouts helped in showing an example of type casting, and in remembering the data types for printf.
-- **My best program here:** [Link to the file](docs/01-Java-Basics/Samal-Day-Trip-Budget-(Hard))
+- **My best program here:** [Link to the file](docs/FOOP-Demo/01-Java-Basics/Samal-Day-Trip-Budget-(Hard)/Bacus.java)
 
 ### Topic 2: Control Structures
 - **What I learned:** I learned how to use if-else statements, for-loops, while, and do-while loops and which situations to use them in. I also learned how to nest for-loops within one another to create a grid or table.
 - **What was hard, and what helped:** E-Wallet Program was the hardest for me because I wanted to print the menu, but the instructions and program wouldn't allow me. What helped was removing every single print that I created for it to properly output what was asked. 
-- **My best program here:** [Link to the file](docs/02-Control-Structures/02-Control-Structures-Proper/Canteen-Meal-Order)
+- **My best program here:** [Link to the file](docs/02-Control-Structures/02-Control-Structures-Proper/Canteen-Meal-Order/Bacus.java)
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** I learned how to use methods and arrays to print out a list and to make programs more reusable.
 - **What was hard, and what helped:** Grade Classifciation was the harder one out of the two because after the list, I had to also count how many were passing and failing grades. I went back to Topic 2 handouts to figure out how to add a counter.
-- **My best program here:** [Link to the file](docs/03-Methods-and-Arrays/Grade-Classification)
+- **My best program here:** [Link to the file](docs/03-Methods-and-Arrays/Grade-Classification/Bacus.java)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** I learned how to create a class and create many objects in the main class from only one class. I also learned how the same methods from the class but with different objects from the main can produce different results.
