@@ -56,7 +56,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 1: Java Basics
 - **What I learned:** I learned how to print in Java using println and printf, the variables and data types to be used for each kind of data, operators like adding, subtracting, multiplying, and dividing. I also learned how get user input using Scanner.
 - **What was hard, and what helped:** Org Shirt Order (Med) was the hardest for me because of the amount of printing that was needed at the end and the operations I did before that, specificallly fo percentPaid because I didn't fully understand type casting during writing it. The handouts helped in showing an example of type casting, and in remembering the data types for printf.
-- **My best program here:** [Link to the file](<01-Java-Basics/Samal-Day-Trip-Budget-(Hard)/Bacus.java>)
+- **My best program here:** [Link to the file](<FOOP%20Demo/01-Java-Basics/Samal-Day-Trip-Budget-(Hard)/Bacus.java>)
 
 ### Topic 2: Control Structures
 - **What I learned:** I learned how to use if-else statements, for-loops, while, and do-while loops and which situations to use them in. I also learned how to nest for-loops within one another to create a grid or table.
